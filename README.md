@@ -27,6 +27,16 @@
   <a href="#-contributing">Contributing</a>
 </p>
 
+<p align="center">
+  <a href="https://frontend-react-two-theta.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_App-00C853?style=for-the-badge" alt="Live Demo"/>
+  </a>
+  &nbsp;
+  <a href="https://ai-driven-expense-tracker-production.up.railway.app">
+    <img src="https://img.shields.io/badge/⚙️_Backend_API-Railway-7B2FF7?style=for-the-badge" alt="Backend API"/>
+  </a>
+</p>
+
 ---
 
 ## ✨ Features
