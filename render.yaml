@@ -1,0 +1,31 @@
+# ═══════════════════════════════════════════
+# Render Blueprint – ExpenseTracker Backend
+# ═══════════════════════════════════════════
+# This file auto-configures your Render service.
+# Deploy via: https://render.com/deploy
+
+services:
+  - type: web
+    name: expense-tracker-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /api/auth/login
+    envVars:
+      - key: DB_URL
+        sync: false          # You'll set this manually
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true  # Render auto-generates a secure random value
+      - key: JWT_EXPIRATION
+        value: 86400000
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://frontend-react-two-theta.vercel.app
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: PORT
+        value: 8080
